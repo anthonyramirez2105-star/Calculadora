@@ -1,0 +1,149 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: 0.3s;
+}
+
+/* CONTENEDOR */
+.calculator {
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  width: 340px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+/* HEADER */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* DISPLAY */
+#display {
+  width: 100%;
+  height: 65px;
+  margin: 15px 0;
+  font-size: 1.8em;
+  text-align: right;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #eef2f7;
+  color: #1f2937;
+  font-weight: 500;
+}
+
+/* BOTONES */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 0.9em;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #e5e7eb;
+  color: #111827;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #d1d5db;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* OPERADORES */
+button:nth-child(4n) {
+  background: #6366f1;
+  color: white;
+}
+
+button:nth-child(4n):hover {
+  background: #4f46e5;
+}
+
+/* BOTÓN C */
+button:nth-child(13) {
+  background: #ef4444;
+  color: white;
+}
+
+/* IGUAL */
+button:nth-last-child(3) {
+  background: #10b981;
+  color: white;
+}
+
+/* ZERO */
+.zero {
+  grid-column: span 2;
+}
+
+/* HISTORIAL */
+.history {
+  margin-top: 15px;
+  max-height: 120px;
+  overflow-y: auto;
+  font-size: 0.8em;
+}
+
+.history li {
+  border-bottom: 1px solid #ddd;
+  padding: 3px;
+}
+
+/* BOTONES SUPERIORES */
+#toggle-theme {
+  background: #111827;
+  color: white;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+#mode {
+  margin-right: 5px;
+  background: #f59e0b;
+  color: white;
+}
+
+/* 🌙 MODO OSCURO */
+.dark {
+  background: #0f172a;
+}
+
+.dark .calculator {
+  background: #1e293b;
+}
+
+.dark #display {
+  background: #0f172a;
+  color: #22c55e;
+}
+
+.dark button {
+  background: #334155;
+  color: white;
+}
+
+.dark button:hover {
+  background: #475569;
+}
+
+.dark .history li {
+  border-bottom: 1px solid #444;
+}
